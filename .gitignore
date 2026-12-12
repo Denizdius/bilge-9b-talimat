@@ -1,0 +1,7 @@
+talimat_data/
+raw_bench/
+data_bench/
+runs/
+__pycache__/
+*.safetensors
+*.gguf

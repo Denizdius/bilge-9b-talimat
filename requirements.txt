@@ -1,0 +1,15 @@
+# training also needs torch>=2.7
+# inference and benchmarks were run with vLLM 0.28.0
+transformers>=5
+huggingface_hub
+pandas
+pyarrow
+tokenizers
+lm_eval
+nltk
+openai
+langdetect
+immutabledict
+datasets
+accelerate
+numpy
